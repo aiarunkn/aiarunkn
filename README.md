@@ -1,34 +1,26 @@
-<h3 align="left">Hi, I'm Aiaru 👋</h3>
+### Aiaru Naukenova
 
-I ship AI-powered products end to end — from customer discovery to deploy. Most of what I build shares one obsession: **disintermediation** — cutting out the middle layer so people (and now, agents) can exchange value directly.
+I build products end to end: I talk to users, write the code, and ship it. I study Business and Computational Sciences at Minerva University (class of 2029). I'm from Astana and live in San Francisco.
 
-Computer Science @ Minerva '29 · from 🇰🇿 Astana, based in 🌉 San Francisco.
+#### Building now
 
----
+**reveclub**: an AI roleplay and world-building game. You can play in worlds that already exist or build your own.
 
-### 🔭 Building now
+#### Projects
 
-- **[Zhol](https://github.com/aiarunkn/zhol)** — B2B freight marketplace connecting shippers and carriers directly, no broker in between. Registered ТОО in Kazakhstan; live customer discovery and first carriers onboarded.
-- **AI Consensus Astana** — teaching AI-assisted / no-code creation to a paid pilot cohort. Getting more people to *build*, not just consume.
-
-### 🧰 Selected work
-
-| Project | What it is | |
+| | | |
 |---|---|---|
-| **[trade-agent](https://github.com/aiarunkn/trade-agent)** | Central Asia trade-compliance multi-agent tool — 🏆 Top 5 @ Agenthon 001 | [live](https://trade-agent-orpin.vercel.app) |
-| **[memoru-crm](https://github.com/aiarunkn/memoru-crm)** | AI personal CRM built on the Claude API | [live](https://memoru-crm.vercel.app) |
-| **[MuniForPublic](https://github.com/aiarunkn/MuniForPublic)** | Civic RAG chatbot for fare-free SF Muni transit advocacy | |
+| [MuniForPublic](https://github.com/aiarunkn/MuniForPublic) | RAG chatbot for the campaign to make SF Muni fare-free. | |
+| [Zhol](https://github.com/aiarunkn/zhol) | B2B freight marketplace in Kazakhstan. I registered the company, ran customer discovery and onboarded the first carriers, then shut it down in 2026. | |
 
-Plus ongoing freelance builds for real businesses (tutoring platforms, studio and brand sites) in Next.js + Supabase, shipped on Vercel.
+#### Client work
 
-### ⚙️ Working with
+I build websites and internal tools for small businesses. One example is Aqyldy Mektep, a school-management platform for a prep center in Astana. I build with Next.js and Supabase and deploy on Vercel.
 
-`TypeScript` · `React / Next.js` · `Node` · `Supabase` · `Python` · LLM APIs & multi-agent systems
+#### Stack
 
----
+TypeScript, React / Next.js, Node, Python, Supabase, LLM APIs
 
-### 📫 Reach me
+#### Contact
 
-🌐 [mywebsite](https://www.aiarunaukenova.com/) · 💼 [LinkedIn](https://linkedin.com/in/YOUR-HANDLE) · ✉️ aiaru.nauken@gmail.com
-
-<sub>Open to forward-deployed / technical PM conversations at AI-infra startups.</sub>
+[aiarunaukenova.com](https://www.aiarunaukenova.com/) · [LinkedIn](https://linkedin.com/in/YOUR-HANDLE) · [aiaru.nauken@gmail.com](mailto:aiaru.nauken@gmail.com)
