@@ -9,7 +9,7 @@ I build products end to end: I talk to users, write the code, and ship it. I stu
 #### Projects
 
 | | | |
-|---|---|---|
+|---|---|
 | [MuniForPublic](https://github.com/aiarunkn/MuniForPublic) | RAG chatbot for the campaign to make SF Muni fare-free. | |
 | [Zhol](https://github.com/aiarunkn/zhol) | B2B freight marketplace in Kazakhstan. I registered the company, ran customer discovery and onboarded the first carriers, then shut it down in 2026. | |
 
